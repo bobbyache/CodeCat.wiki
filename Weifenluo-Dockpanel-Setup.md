@@ -12,3 +12,4 @@
 * A new checked item, DockPanel, should be visible in the list. Ensure that the check box next to it is checked, and then click OK.
 * After following these directions, then a DockPanel item should be visible, and you can just drag it to the Designer.
 
+Tutorial: http://www.independent-software.com/weifenluo-dockpanelsuite-tutorial-cookbook/
