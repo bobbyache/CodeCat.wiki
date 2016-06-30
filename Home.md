@@ -4,7 +4,6 @@
 ### Status
 * Code Cat is currently deployable from branch "master" and can be compiled into a desktop application.
 * Currently lives as a Windows Forms Application written in C#.
-* Although
 
 There is currently no documentation available.
 
